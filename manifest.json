@@ -1,0 +1,9 @@
+{
+  "name": "Tic-Tac-Toe by Vaishnavi",
+  "short_name": "Tic-Tac-Toe",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1e1b4b",
+  "theme_color": "#7e22ce",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
